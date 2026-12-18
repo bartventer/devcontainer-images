@@ -1,9 +1,9 @@
 {
   "features": {
     "ghcr.io/bartventer/arch-devcontainer-features/docker-in-docker": {
-      "version": "1.3.47",
-      "resolved": "ghcr.io/bartventer/arch-devcontainer-features/docker-in-docker@sha256:6658b243ff1f045e99300cfe68cd7b5edeb913b71475eed678cb5191bee4dd65",
-      "integrity": "sha256:6658b243ff1f045e99300cfe68cd7b5edeb913b71475eed678cb5191bee4dd65"
+      "version": "1.3.48",
+      "resolved": "ghcr.io/bartventer/arch-devcontainer-features/docker-in-docker@sha256:143543b55d9ce76c2bd855d334e6f7492eb08e714f0becc64639fe98fc220ae9",
+      "integrity": "sha256:143543b55d9ce76c2bd855d334e6f7492eb08e714f0becc64639fe98fc220ae9"
     }
   }
 }
