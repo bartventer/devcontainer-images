@@ -2,8 +2,8 @@
   "features": {
     "ghcr.io/bartventer/arch-devcontainer-features/common-utils": {
       "version": "1.4.162",
-      "resolved": "ghcr.io/bartventer/arch-devcontainer-features/common-utils@sha256:cec3afa93e5c7268633dd85f88cdc890f8366303f4d7fc1eec001c03460416da",
-      "integrity": "sha256:cec3afa93e5c7268633dd85f88cdc890f8366303f4d7fc1eec001c03460416da"
+      "resolved": "ghcr.io/bartventer/arch-devcontainer-features/common-utils@sha256:43fd2439c7bb03250599aadc19264f294dee2b6df4c881c3ba0504d79b736a14",
+      "integrity": "sha256:43fd2439c7bb03250599aadc19264f294dee2b6df4c881c3ba0504d79b736a14"
     }
   }
 }
